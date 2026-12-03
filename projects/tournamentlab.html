@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="TournamentLab is a Python command-line Esports League Manager built by Abu Oloche Samuel. Explore its features, architecture, and testing.">
+
+    <title>TournamentLab | Abu Oloche Samuel</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="case-study-page">
+
+    <header class="navbar">
+        <div class="container nav-container">
+
+            <a href="../index.html" class="logo">
+                Abu Oloche<span>.</span>
+            </a>
+
+            <nav>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#projects">Projects</a>
+                <a href="../index.html#contact">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="container">
+
+                <p class="section-label">PROJECT CASE STUDY</p>
+
+                <h1>
+                    Tournament<span>Lab</span>
+                </h1>
+
+                <h2>Esports League Manager</h2>
+
+                <p>
+                    A Python command-line application designed to manage
+                    esports league tournaments, generate fixtures,
+                    record match results, calculate league standings,
+                    and identify tournament champions.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a
+                        href="https://github.com/Olochman-tech/TournamentLab"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-primary"
+                    >
+                        View on GitHub
+                    </a>
+
+                    <a href="../index.html#projects" class="btn btn-secondary">
+                        Back to Projects
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="section">
+            <div class="container">
+
+                <h2>Project Overview</h2>
+
+                <p>
+                    TournamentLab is a Python-based command-line
+                    Esports League Manager that helps organise and
+                    manage a single round-robin tournament.
+                </p>
+
+                <p>
+                    The application allows users to register teams,
+                    generate fixtures automatically, record match
+                    scores, calculate league standings, and save
+                    tournament data for future use.
+                </p>
+
+                <p>
+                    The project focuses on modular programming,
+                    data validation, structured data management,
+                    persistence, and automated testing.
+                </p>
+
+            </div>
+        </section>
+
+
+        <section class="section">
+            <div class="container">
+
+                <h2>Key Features</h2>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card">
+                        <h3>Team Management</h3>
+                        <p>
+                            Register between 4 and 8 teams while
+                            preventing duplicate names.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Fixture Generation</h3>
+                        <p>
+                            Automatically generate single round-robin
+                            fixtures so every team meets every other
+                            team once.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Match Results</h3>
+                        <p>
+                            Record match scores with validation
+                            to prevent invalid results.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>League Standings</h3>
+                        <p>
+                            Calculate points, wins, draws, losses,
+                            goals scored, goals conceded, and
+                            goal difference.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>JSON Persistence</h3>
+                        <p>
+                            Save and load tournament information
+                            using structured JSON data.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Demo Simulation</h3>
+                        <p>
+                            Run a reproducible demo simulation
+                            without modifying the actual tournament.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="section">
+            <div class="container">
+
+                <h2>Technologies Used</h2>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card">
+                        <h3>Python</h3>
+                        <p>Core application programming language.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>JSON</h3>
+                        <p>Tournament data storage and retrieval.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Unittest</h3>
+                        <p>Automated testing using Python's standard library.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Git & GitHub</h3>
+                        <p>Version control and project hosting.</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="section">
+            <div class="container">
+
+                <h2>Project Architecture</h2>
+
+                <p>
+                    TournamentLab uses a modular structure that
+                    separates application responsibilities into
+                    different Python modules.
+                </p>
+
+                <div class="project-card">
+
+                    <pre><code>TournamentLab/
+│
+├── main.py
+│
+├── tournament/
+│   ├── __init__.py
+│   ├── cli.py
+│   ├── teams.py
+│   ├── fixtures.py
+│   ├── standings.py
+│   ├── storage.py
+│   └── demo.py
+│
+├── tests/
+│   ├── test_teams.py
+│   ├── test_fixtures.py
+│   ├── test_standings.py
+│   ├── test_storage.py
+│   └── test_demo.py
+│
+└── README.md</code></pre>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="section">
+            <div class="container">
+
+                <h2>Testing and Quality Assurance</h2>
+
+                <div class="project-card">
+
+                    <h3>20 Automated Tests Passed</h3>
+
+                    <p>
+                        The application was tested using Python's
+                        built-in unittest framework.
+                    </p>
+
+                    <p>
+                        Tests cover team registration, fixture
+                        generation, score validation, league
+                        standings, JSON persistence, and demo
+                        simulation.
+                    </p>
+
+                    <p>
+                        All 20 tests passed successfully.
+                    </p>
+
+                    <pre><code>python3 -m unittest discover -s tests -v
+
+Ran 20 tests in 0.007s
+
+OK</code></pre>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="section">
+            <div class="container">
+
+                <h2>What I Learned</h2>
+
+                <p>
+                    Developing TournamentLab strengthened my
+                    understanding of Python dictionaries, lists,
+                    modular programming, object mutation and copying,
+                    data validation, and JSON persistence.
+                </p>
+
+                <p>
+                    I also gained practical experience generating
+                    round-robin fixtures, calculating league
+                    standings from match records, writing automated
+                    tests, and organising a maintainable project.
+                </p>
+
+            </div>
+        </section>
+
+
+        <section class="section">
+            <div class="container">
+
+                <h2>Project Repository</h2>
+
+                <p>
+                    Explore the source code, documentation,
+                    and implementation of TournamentLab.
+                </p>
+
+                <a
+                    href="https://github.com/Olochman-tech/TournamentLab"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary"
+                >
+                    Explore GitHub Repository
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+        <div class="container">
+
+            <p>
+                &copy; 2026 Abu Oloche Samuel.
+                All Rights Reserved.
+            </p>
+
+        </div>
+    </footer>
+
+</body>
+</html>
