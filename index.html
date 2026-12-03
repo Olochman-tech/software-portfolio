@@ -4,27 +4,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of Abu Oloche Samuel, an aspiring software engineer focused on Python, Go, and full-stack development.">
-    <meta name="author" content="Abu Oloche Samuel">
 
-    <title>Abu Oloche Samuel | Aspiring Software Engineer</title>
+    <meta name="description" content="Abu Oloche Samuel is an aspiring software engineer focused on Python, Go, and full-stack development. Explore his projects, technical skills, and professional portfolio.">
+
+    <meta name="author" content="Abu Oloche Samuel">
+    <meta name="theme-color" content="#080d1b">
+
+    <title>Abu Oloche Samuel | Software Engineer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
 </head>
 
 <body>
 
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
     <header class="header">
-        <nav class="navbar">
-            <a href="#home" class="logo">Abu<span>.</span></a>
+        <nav class="navbar container">
+
+            <a href="#home" class="logo" aria-label="Abu home">
+                ABU<span>.</span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
 
             <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
+
+            <a href="#contact" class="nav-cta">Let's Talk <span>↗</span></a>
+
         </nav>
     </header>
 
@@ -32,75 +57,173 @@
 
         <!-- Hero Section -->
 
-        <section class="hero" id="home">
-            <div class="hero-content">
+        <section class="hero container" id="home">
 
-                <p class="intro">Hello, I'm</p>
+            <div class="hero-content reveal">
 
-                <h1>Abu Oloche Samuel</h1>
+                <div class="availability">
+                    <span class="status-dot"></span>
+                    Open to internship opportunities
+                </div>
+
+                <p class="intro">HELLO, I'M</p>
+
+                <h1>
+                    Abu Oloche
+                    <span>Samuel.</span>
+                </h1>
 
                 <h2>Aspiring Software Engineer</h2>
 
                 <p class="hero-description">
-                    I am a software developer focused on building practical
-                    applications and solving problems through technology.
-                    I work with Python, Go, and web development technologies,
-                    and I am continuously improving my software engineering skills.
+                    I build practical software applications and explore
+                    solutions to real-world problems through technology.
+                    My focus is on Python, Go, and full-stack development.
+                    I'm constantly learning, building, and improving.
                 </p>
 
-<div class="hero-buttons">
-    <a href="#projects" class="btn btn-primary">
-        View My Projects
-    </a>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        Explore My Work <span>↗</span>
+                    </a>
 
-    <a href="#contact" class="btn btn-secondary">
-        Contact Me
-    </a>
+                    <a href="Abu_Oloche_Samuel_Software_Engineering_CV.pdf"
+                       class="btn btn-secondary"
+                       download>
+                        Download CV ↓
+                    </a>
+                </div>
 
-    <a href="Abu_Oloche_Samuel_Software_Engineering_CV.pdf"
-       class="btn btn-primary"
-       download>
-        Download My CV
-    </a>
-</div>
-</section>
+                <div class="hero-socials">
+                    <a href="https://github.com/Olochman-tech"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        GitHub ↗
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/abu-oloche-30b275453/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        LinkedIn ↗
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-visual reveal">
+
+                <div class="profile-card">
+
+                    <div class="profile-card-top">
+                        <span class="window-dot"></span>
+                        <span class="window-dot"></span>
+                        <span class="window-dot"></span>
+                        <span class="card-label">DEVELOPER PROFILE</span>
+                    </div>
+
+                    <div class="profile-avatar">
+                        AS
+                    </div>
+
+                    <h3>Abu Oloche Samuel</h3>
+                    <p class="profile-role">Aspiring Software Engineer</p>
+
+                    <div class="profile-divider"></div>
+
+                    <div class="profile-detail">
+                        <span>Primary Languages</span>
+                        <strong>Python · Go</strong>
+                    </div>
+
+                    <div class="profile-detail">
+                        <span>Development Focus</span>
+                        <strong>Full-Stack Development</strong>
+                    </div>
+
+                    <div class="profile-detail">
+                        <span>Tools</span>
+                        <strong>Git · Linux · PostgreSQL</strong>
+                    </div>
+
+                    <div class="code-preview">
+                        <p><span class="code-purple">def</span> <span class="code-blue">build_future</span>():</p>
+                        <p class="code-indent"><span class="code-purple">return</span> "Keep learning"</p>
+                        <p class="code-indent"><span class="code-purple">return</span> "Keep building"</p>
+                    </div>
+
+                </div>
+
+                <div class="floating-tag tag-python">Python</div>
+                <div class="floating-tag tag-go">Go</div>
+
+            </div>
+
+        </section>
 
         <!-- About Section -->
 
-        <section class="section" id="about">
+        <section class="section container" id="about">
 
-            <div class="section-heading">
-                <p class="section-label">Introduction</p>
-                <h2>About Me</h2>
+            <div class="section-heading reveal">
+                <p class="section-label">01 / INTRODUCTION</p>
+                <h2>About <span>Me</span></h2>
+                <p class="section-subtitle">
+                    A little about my journey into software development.
+                </p>
             </div>
 
-            <div class="about-content">
+            <div class="about-grid">
 
-                <p>
-                    I am an aspiring software engineer with a strong interest
-                    in full-stack development and building useful software
-                    applications.
-                </p>
+                <div class="about-main reveal">
 
-                <p>
-                    My programming experience includes developing projects
-                    with Python and Go, building web applications, working
-                    with databases, and writing tests to improve software
-                    reliability.
-                </p>
+                    <p>
+                        I am an aspiring software engineer with a strong
+                        interest in full-stack development and building
+                        useful software applications.
+                    </p>
 
-                <p>
-                    Through hands-on projects, I have developed experience
-                    with problem-solving, debugging, version control, and
-                    application development. I enjoy learning new technologies
-                    and turning ideas into working software.
-                </p>
+                    <p>
+                        My programming experience includes developing
+                        projects with Python and Go, building web
+                        applications, working with databases, and writing
+                        tests to improve software reliability.
+                    </p>
 
-                <p>
-                    I am currently seeking an internship opportunity where
-                    I can contribute to real-world projects, learn from
-                    experienced developers, and grow as a software engineer.
-                </p>
+                    <p>
+                        Through hands-on projects, I have developed
+                        experience with problem-solving, debugging,
+                        version control, and application development.
+                        I enjoy learning new technologies and turning
+                        ideas into working software.
+                    </p>
+
+                    <p>
+                        I am currently seeking an opportunity where I can
+                        contribute to real-world projects, learn from
+                        experienced developers, and grow as a software
+                        engineer.
+                    </p>
+
+                </div>
+
+                <div class="about-highlight reveal">
+
+                    <div class="highlight-icon">⌘</div>
+
+                    <h3>My Development Approach</h3>
+
+                    <p>
+                        Learn continuously. Build practically. Test carefully.
+                        Improve consistently.
+                    </p>
+
+                    <div class="highlight-tags">
+                        <span>Problem Solving</span>
+                        <span>Continuous Learning</span>
+                        <span>Clean Code</span>
+                    </div>
+
+                </div>
 
             </div>
 
@@ -108,44 +231,53 @@
 
         <!-- Skills Section -->
 
-        <section class="section" id="skills">
+        <section class="section container" id="skills">
 
-            <div class="section-heading">
-                <p class="section-label">What I Work With</p>
-                <h2>Technical Skills</h2>
+            <div class="section-heading reveal">
+                <p class="section-label">02 / MY TOOLKIT</p>
+                <h2>Technical <span>Skills</span></h2>
+                <p class="section-subtitle">
+                    Technologies and tools I use in my development journey.
+                </p>
             </div>
 
             <div class="skills-grid">
 
-                <div class="skill-card">
+                <article class="skill-card reveal">
+                    <div class="skill-icon">Py</div>
                     <h3>Programming Languages</h3>
                     <p>Python, Go</p>
-                </div>
+                </article>
 
-                <div class="skill-card">
+                <article class="skill-card reveal">
+                    <div class="skill-icon">&lt;/&gt;</div>
                     <h3>Frontend Development</h3>
                     <p>HTML5, CSS3, JavaScript</p>
-                </div>
+                </article>
 
-                <div class="skill-card">
+                <article class="skill-card reveal">
+                    <div class="skill-icon">{ }</div>
                     <h3>Backend Development</h3>
                     <p>Go, Python, Django</p>
-                </div>
+                </article>
 
-                <div class="skill-card">
+                <article class="skill-card reveal">
+                    <div class="skill-icon">⌘</div>
                     <h3>Development Tools</h3>
                     <p>Git, GitHub, Linux</p>
-                </div>
+                </article>
 
-                <div class="skill-card">
+                <article class="skill-card reveal">
+                    <div class="skill-icon">DB</div>
                     <h3>Database Technologies</h3>
                     <p>PostgreSQL, JSON data storage</p>
-                </div>
+                </article>
 
-                <div class="skill-card">
+                <article class="skill-card reveal">
+                    <div class="skill-icon">✓</div>
                     <h3>Software Development</h3>
                     <p>RESTful web applications, automated testing, debugging</p>
-                </div>
+                </article>
 
             </div>
 
@@ -153,20 +285,30 @@
 
         <!-- Projects Section -->
 
-        <section class="section" id="projects">
+        <section class="section container" id="projects">
 
-            <div class="section-heading">
-                <p class="section-label">My Work</p>
-                <h2>Featured Projects</h2>
+            <div class="section-heading reveal">
+                <p class="section-label">03 / SELECTED WORK</p>
+                <h2>Featured <span>Projects</span></h2>
+                <p class="section-subtitle">
+                    Some of the applications I have built and worked on.
+                </p>
             </div>
 
             <div class="projects-grid">
 
-                <div class="project-card">
+                <article class="project-card reveal">
+
+                    <div class="project-top">
+                        <div class="project-icon">TL</div>
+                        <span class="project-number">01</span>
+                    </div>
+
+                    <p class="project-category">PYTHON · CLI APPLICATION</p>
 
                     <h3>TournamentLab</h3>
 
-                    <p>
+                    <p class="project-description">
                         A Python command-line application for managing
                         esports tournaments. It supports team registration,
                         automatic round-robin fixture generation, match
@@ -181,21 +323,27 @@
                         <span>Testing</span>
                     </div>
 
-                    <a
-                        href="https://github.com/Olochman-tech/TournamentLab"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="project-link">
-                        View on GitHub →
+                    <a href="https://github.com/Olochman-tech/TournamentLab"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        View Repository <span>↗</span>
                     </a>
 
-                </div>
+                </article>
 
-                <div class="project-card">
+                <article class="project-card reveal">
 
-                    <h3>Mystery Island — The Lost Lighthouse</h3>
+                    <div class="project-top">
+                        <div class="project-icon">MI</div>
+                        <span class="project-number">02</span>
+                    </div>
 
-                    <p>
+                    <p class="project-category">PYTHON · TEXT ADVENTURE</p>
+
+                    <h3>Mystery Island</h3>
+
+                    <p class="project-description">
                         A Python command-line adventure game where players
                         explore an island, collect items, manage energy,
                         solve challenges, and complete a lighthouse rescue
@@ -209,25 +357,32 @@
                         <span>Git</span>
                     </div>
 
-                    <a
-                        href="https://github.com/Olochman-tech/mystery_island_game"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="project-link">
-                        View on GitHub →
+                    <a href="https://github.com/Olochman-tech/mystery_island_game"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        View Repository <span>↗</span>
                     </a>
 
-                </div>
+                </article>
 
-                <div class="project-card">
+                <article class="project-card reveal">
+
+                    <div class="project-top">
+                        <div class="project-icon">AW</div>
+                        <span class="project-number">03</span>
+                    </div>
+
+                    <p class="project-category">GO · WEB APPLICATION</p>
 
                     <h3>ASCII Art Web</h3>
 
-                    <p>
-                        A Go-based web application that converts user-entered
-                        text into ASCII art through a browser interface.
-                        It supports Standard, Shadow, and Thinkertoy banner
-                        styles, with input validation and automated tests.
+                    <p class="project-description">
+                        A Go-based web application that converts
+                        user-entered text into ASCII art through a browser
+                        interface. It supports Standard, Shadow, and
+                        Thinkertoy banner styles, with input validation
+                        and automated tests.
                     </p>
 
                     <div class="project-tech">
@@ -238,21 +393,27 @@
                         <span>Testing</span>
                     </div>
 
-                    <a
-                        href="https://github.com/Olochman-tech/ascii-art-web"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="project-link">
-                        View on GitHub →
+                    <a href="https://github.com/Olochman-tech/ascii-art-web"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        View Repository <span>↗</span>
                     </a>
 
-                </div>
+                </article>
 
-                <div class="project-card">
+                <article class="project-card reveal">
+
+                    <div class="project-top">
+                        <div class="project-icon">OS</div>
+                        <span class="project-number">04</span>
+                    </div>
+
+                    <p class="project-category">GO · BUSINESS WEBSITE</p>
 
                     <h3>Olochman Multipurpose Services</h3>
 
-                    <p>
+                    <p class="project-description">
                         A Go-based business website project designed to
                         provide online access to NIN-related services
                         and CAC registration requests through dedicated
@@ -266,15 +427,14 @@
                         <span>JavaScript</span>
                     </div>
 
-                    <a
-                        href="https://github.com/Olochman-tech/oloch--services"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="project-link">
-                        View on GitHub →
+                    <a href="https://github.com/Olochman-tech/oloch--services"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        View Repository <span>↗</span>
                     </a>
 
-                </div>
+                </article>
 
             </div>
 
@@ -282,53 +442,61 @@
 
         <!-- Contact Section -->
 
-        <section class="section contact-section" id="contact">
+        <section class="section container" id="contact">
 
-            <div class="section-heading">
-                <p class="section-label">Get In Touch</p>
-                <h2>Let's Connect</h2>
-            </div>
+            <div class="contact-card reveal">
 
-            <p>
-                I am open to software engineering internship opportunities,
-                collaboration, and conversations about technology.
-                Feel free to reach out.
-            </p>
+                <p class="section-label">04 / GET IN TOUCH</p>
 
-            <a href="mailto:abuoloche90@gmail.com" class="btn btn-primary">
-                Send Me an Email
-            </a>
+                <h2>Let's Build Something <span>Meaningful.</span></h2>
 
-            <div class="social-links">
+                <p class="contact-description">
+                    I am open to software engineering opportunities,
+                    collaboration, and conversations about technology.
+                    If you have an opportunity or would like to connect,
+                    feel free to reach out.
+                </p>
 
-                <a
-                    href="https://github.com/Olochman-tech"
-                    target="_blank"
-                    rel="noopener noreferrer">
-                    GitHub
+                <a href="mailto:abuoloche90@gmail.com" class="btn btn-primary">
+                    Send Me an Email <span>↗</span>
                 </a>
 
-                <a
-                    href="https://www.linkedin.com/in/abu-oloche-30b275453/"
-                    target="_blank"
-                    rel="noopener noreferrer">
-                    LinkedIn
-                </a>
+                <div class="social-links">
+
+                    <a href="https://github.com/Olochman-tech"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        GitHub ↗
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/abu-oloche-30b275453/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        LinkedIn ↗
+                    </a>
+
+                </div>
+
+                <p class="contact-email">abuoloche90@gmail.com</p>
 
             </div>
-
-            <p class="contact-email">
-                abuoloche90@gmail.com
-            </p>
 
         </section>
 
     </main>
 
     <footer class="footer">
-        <p>
-            &copy; 2026 Abu Oloche Samuel. All rights reserved.
-        </p>
+
+        <div class="container footer-content">
+
+            <a href="#home" class="logo">ABU<span>.</span></a>
+
+            <p>Designed and built by Abu Oloche Samuel.</p>
+
+            <p>&copy; 2026 All rights reserved.</p>
+
+        </div>
+
     </footer>
 
 </body>
