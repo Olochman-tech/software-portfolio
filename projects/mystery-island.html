@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Mystery Island: The Lost Lighthouse is a Python command-line adventure game built by Abu Oloche Samuel. Explore its features, architecture, and automated testing.">
+
+    <title>Mystery Island | Abu Oloche Samuel</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="case-study-page">
+
+    <header class="navbar">
+        <div class="container nav-container">
+
+            <a href="../index.html" class="logo">
+                Abu Oloche<span>.</span>
+            </a>
+
+            <nav>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#projects">Projects</a>
+                <a href="../index.html#contact">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="container">
+
+                <p class="section-label">PROJECT CASE STUDY</p>
+
+                <h1>
+                    Mystery <span>Island</span>
+                </h1>
+
+                <h2>The Lost Lighthouse</h2>
+
+                <p>
+                    A Python command-line adventure game where players
+                    explore a mysterious island, collect essential
+                    items, manage their energy, overcome obstacles,
+                    and light a lighthouse beacon to secure rescue.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a
+                        href="https://github.com/Olochman-tech/mystery_island_game"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-primary"
+                    >
+                        View on GitHub
+                    </a>
+
+                    <a href="../index.html#projects" class="btn btn-secondary">
+                        Back to Projects
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="section">
+            <div class="container">
+
+                <h2>Project Overview</h2>
+
+                <p>
+                    Mystery Island: The Lost Lighthouse is a
+                    beginner-friendly, text-based adventure game
+                    developed with Python.
+                </p>
+
+                <p>
+                    The player becomes stranded on an island after
+                    a storm and must explore different locations,
+                    collect a rope and lantern, manage limited energy,
+                    and reach the Lighthouse to light the beacon.
+                </p>
+
+                <p>
+                    The project focuses on Python fundamentals,
+                    functions, conditional logic, loops, inventory
+                    management, game-state management, input
+                    validation, and automated testing.
+                </p>
+
+            </div>
+        </section>
+
+
+        <section class="section">
+            <div class="container">
+
+                <h2>Key Features</h2>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card">
+                        <h3>Island Exploration</h3>
+                        <p>
+                            Explore five locations: Beach, Jungle,
+                            Cave, Old Bridge, and Lighthouse.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Inventory Management</h3>
+                        <p>
+                            Collect and manage essential items,
+                            including the rope and lantern.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Energy Management</h3>
+                        <p>
+                            Start with five energy points. Every
+                            successful move costs one energy point.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Movement Restrictions</h3>
+                        <p>
+                            Validate movement between locations
+                            and require a rope before crossing
+                            the Old Bridge.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Rest and Recovery</h3>
+                        <p>
+                            Rest once in the Cave to recover up
+                            to two energy points, without exceeding
+                            the maximum of five.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Winning and Replay</h3>
+                        <p>
+                            Light the beacon with the lantern
+                            at the Lighthouse, win the adventure,
+                            and start another game if desired.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="section">
+            <div class="container">
+
+                <h2>Technologies Used</h2>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card">
+                        <h3>Python</h3>
+                        <p>
+                            Main programming language used to
+                            implement the game.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Python Standard Library</h3>
+                        <p>
+                            Built-in Python functionality without
+                            external packages.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Unittest</h3>
+                        <p>
+                            Automated testing of game logic
+                            and important gameplay rules.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Git & GitHub</h3>
+                        <p>
+                            Version control and source-code hosting.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="section">
+            <div class="container">
+
+                <h2>Project Architecture</h2>
+
+                <p>
+                    The project uses a simple structure that separates
+                    game logic, user interaction, and automated tests.
+                    This makes the application easier to understand,
+                    maintain, and test.
+                </p>
+
+                <div class="project-card">
+
+                    <pre><code>mystery_island_game/
+│
+├── game.py
+│
+├── main.py
+│
+├── tests/
+│   └── test_game.py
+│
+├── README.md
+│
+└── .gitignore</code></pre>
+
+                </div>
+
+                <div class="project-card">
+
+                    <h3>How the Main Files Work</h3>
+
+                    <p>
+                        <strong>game.py:</strong>
+                        Contains the core game logic, including
+                        movement, energy calculation, item collection,
+                        resting, beacon activation, and game-state rules.
+                    </p>
+
+                    <p>
+                        <strong>main.py:</strong>
+                        Provides the command-line interface. It
+                        displays the game menu, receives player input,
+                        shows the current game status, and manages
+                        replay functionality.
+                    </p>
+
+                    <p>
+                        <strong>tests/test_game.py:</strong>
+                        Contains automated tests that verify the
+                        behaviour of the game's functions and rules.
+                    </p>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="section">
+            <div class="container">
+
+                <h2>Testing and Quality Assurance</h2>
+
+                <div class="project-card">
+
+                    <h3>14 Automated Tests Passed</h3>
+
+                    <p>
+                        The project uses Python's built-in unittest
+                        framework to test important game functions
+                        and gameplay restrictions.
+                    </p>
+
+                    <p>
+                        Tests cover game initialization, energy
+                        management, movement validation, inventory
+                        restrictions, bridge access, beacon
+                        requirements, Cave resting, and exhaustion.
+                    </p>
+
+                    <p>
+                        All 14 automated tests passed successfully.
+                    </p>
+
+                    <pre><code>python3 -m unittest discover -s tests -v
+
+Ran 14 tests
+
+OK</code></pre>
+
+                </div>
+
+                <div class="project-card">
+
+                    <h3>Manual Gameplay Testing</h3>
+
+                    <p>
+                        I also played through the game manually
+                        to verify the player experience and
+                        important gameplay scenarios.
+                    </p>
+
+                    <p>
+                        The manual walkthrough included collecting
+                        the rope and lantern, navigating the island,
+                        resting in the Cave, crossing the Old Bridge,
+                        reaching the Lighthouse, lighting the beacon,
+                        winning the game, replaying, and quitting.
+                    </p>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="section">
+            <div class="container">
+
+                <h2>What I Learned</h2>
+
+                <p>
+                    Developing Mystery Island strengthened my
+                    understanding of Python functions, dictionaries,
+                    lists, conditional statements, loops, and
+                    managing application state.
+                </p>
+
+                <p>
+                    I gained practical experience separating game
+                    logic from user interaction, validating user
+                    input, managing an inventory, controlling
+                    movement, and implementing game rules.
+                </p>
+
+                <p>
+                    I also improved my understanding of automated
+                    testing with unittest, debugging, and using
+                    Git and GitHub to manage a software project.
+                </p>
+
+            </div>
+        </section>
+
+
+        <section class="section">
+            <div class="container">
+
+                <h2>Project Repository</h2>
+
+                <p>
+                    Explore the source code, documentation,
+                    and implementation of Mystery Island.
+                </p>
+
+                <a
+                    href="https://github.com/Olochman-tech/mystery_island_game"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary"
+                >
+                    Explore GitHub Repository
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+        <div class="container">
+
+            <p>
+                &copy; 2026 Abu Oloche Samuel.
+                All Rights Reserved.
+            </p>
+
+        </div>
+    </footer>
+
+</body>
+</html>
