@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="ASCII Art Web is a Go web application built by Abu Oloche Samuel. Explore its features, architecture, and automated testing.">
+
+    <title>ASCII Art Web | Abu Oloche Samuel</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="case-study-page">
+
+    <header class="navbar">
+        <div class="container nav-container">
+
+            <a href="../index.html" class="logo">
+                Abu Oloche<span>.</span>
+            </a>
+
+            <nav>
+                <a href="../index.html">Home</a>
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#projects">Projects</a>
+                <a href="../index.html#contact">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="container">
+
+                <p class="section-label">PROJECT CASE STUDY</p>
+
+                <h1>
+                    ASCII Art <span>Web</span>
+                </h1>
+
+                <h2>Browser-Based ASCII Art Generator</h2>
+
+                <p>
+                    A Go web application that allows users to enter
+                    text, select from three banner styles, and
+                    generate ASCII art directly in their browser.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a
+                        href="https://github.com/Olochman-tech/ascii-art-web"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-primary"
+                    >
+                        View on GitHub
+                    </a>
+
+                    <a href="../index.html#projects" class="btn btn-secondary">
+                        Back to Projects
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="section">
+            <div class="container">
+
+                <h2>Project Overview</h2>
+
+                <p>
+                    ASCII Art Web is a browser-based application
+                    developed with Go. It converts user-submitted
+                    text into ASCII art using built-in character
+                    patterns.
+                </p>
+
+                <p>
+                    Users can enter text, select a banner style,
+                    and submit the form to generate their result.
+                    The application supports Standard, Shadow,
+                    and Thinkertoy styles.
+                </p>
+
+                <p>
+                    The project focuses on Go web development,
+                    HTTP request handling, HTML templating,
+                    input validation, error handling, and
+                    automated testing.
+                </p>
+
+            </div>
+        </section>
+
+
+        <section class="section">
+            <div class="container">
+
+                <h2>Key Features</h2>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card">
+                        <h3>Text Input</h3>
+                        <p>
+                            Users can enter text through a
+                            browser-based form and submit it
+                            for ASCII art generation.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Standard Banner</h3>
+                        <p>
+                            Generates ASCII art using the
+                            Standard banner style.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Shadow Banner</h3>
+                        <p>
+                            Provides an alternative ASCII art
+                            appearance using the Shadow style.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Thinkertoy Banner</h3>
+                        <p>
+                            Generates ASCII art using the
+                            Thinkertoy style.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Input Validation</h3>
+                        <p>
+                            Checks for empty input, invalid
+                            banner selections, and unsupported
+                            characters.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Error Handling</h3>
+                        <p>
+                            Handles invalid requests and
+                            displays appropriate error messages
+                            to users.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="section">
+            <div class="container">
+
+                <h2>Technologies Used</h2>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card">
+                        <h3>Go</h3>
+                        <p>
+                            Main programming language used
+                            for the web application and
+                            ASCII rendering logic.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>HTML</h3>
+                        <p>
+                            Structures the browser interface
+                            and input form.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>CSS</h3>
+                        <p>
+                            Styles the application interface
+                            and generated output.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Go HTML Templates</h3>
+                        <p>
+                            Uses Go's html/template package
+                            to render dynamic web pages.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>HTTP</h3>
+                        <p>
+                            Uses Go's net/http package
+                            for routing and request handling.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Git & GitHub</h3>
+                        <p>
+                            Version control and source code
+                            hosting.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="section">
+            <div class="container">
+
+                <h2>Project Architecture</h2>
+
+                <p>
+                    The application separates HTTP routing,
+                    request handling, page data, and ASCII
+                    rendering into different files and packages.
+                </p>
+
+                <div class="project-card">
+
+                    <pre><code>ascii-art-web/
+│
+├── main.go
+├── handler.go
+├── data.go
+├── go.mod
+│
+├── renderer/
+│   ├── renderer.go
+│   └── renderer_test.go
+│
+├── templates/
+│   └── index.html
+│
+├── static/
+│   └── style.css
+│
+└── README.md</code></pre>
+
+                </div>
+
+                <p>
+                    <strong>main.go:</strong>
+                    Configures the HTTP routes and starts
+                    the web server.
+                </p>
+
+                <p>
+                    <strong>handler.go:</strong>
+                    Processes browser requests, validates
+                    submitted form data, and calls the
+                    rendering package.
+                </p>
+
+                <p>
+                    <strong>data.go:</strong>
+                    Defines the PageData structure used
+                    to pass information to the HTML template.
+                </p>
+
+                <p>
+                    <strong>renderer/:</strong>
+                    Contains the ASCII art generation logic
+                    and its automated tests.
+                </p>
+
+                <p>
+                    <strong>templates/ and static/:</strong>
+                    Contain the HTML page and CSS styling
+                    used by the browser interface.
+                </p>
+
+            </div>
+        </section>
+
+
+        <section class="section">
+            <div class="container">
+
+                <h2>Testing and Quality Assurance</h2>
+
+                <div class="project-card">
+
+                    <h3>5 Renderer Test Functions Passed</h3>
+
+                    <p>
+                        The renderer package was tested using
+                        Go's built-in testing package.
+                    </p>
+
+                    <p>
+                        Tests cover standard ASCII rendering,
+                        support for all three banner styles,
+                        invalid banner rejection, unsupported
+                        character rejection, and empty input.
+                    </p>
+
+                    <p>
+                        All five renderer test functions
+                        passed successfully.
+                    </p>
+
+                    <pre><code>go test -v ./...
+
+?       ascii-art-web   [no test files]
+
+=== RUN   TestRenderStandard
+--- PASS: TestRenderStandard
+
+=== RUN   TestRenderBannerStyles
+--- PASS: TestRenderBannerStyles
+
+=== RUN   TestInvalidBanner
+--- PASS: TestInvalidBanner
+
+=== RUN   TestUnsupportedCharacter
+--- PASS: TestUnsupportedCharacter
+
+=== RUN   TestEmptyInput
+--- PASS: TestEmptyInput
+
+PASS
+ok      ascii-art-web/renderer</code></pre>
+
+                    <p>
+                        The web application was also manually
+                        tested in the browser. All three banner
+                        styles generated successfully, and both
+                        browser-side and server-side empty-input
+                        validation were verified.
+                    </p>
+
+                    <p>
+                        The main application package does not
+                        currently contain automated test files.
+                    </p>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="section">
+            <div class="container">
+
+                <h2>What I Learned</h2>
+
+                <p>
+                    Developing ASCII Art Web strengthened my
+                    understanding of Go web development,
+                    HTTP routing, request methods, form
+                    processing, and HTML templating.
+                </p>
+
+                <p>
+                    I gained practical experience separating
+                    application responsibilities into different
+                    files and packages, validating user input,
+                    handling errors, and writing automated tests
+                    in Go.
+                </p>
+
+                <p>
+                    I also learned how browser-side validation
+                    works alongside server-side validation
+                    to make a web application more reliable.
+                </p>
+
+            </div>
+        </section>
+
+
+        <section class="section">
+            <div class="container">
+
+                <h2>Project Repository</h2>
+
+                <p>
+                    Explore the source code, documentation,
+                    and implementation of ASCII Art Web.
+                </p>
+
+                <a
+                    href="https://github.com/Olochman-tech/ascii-art-web"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary"
+                >
+                    Explore GitHub Repository
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+        <div class="container">
+
+            <p>
+                &copy; 2026 Abu Oloche Samuel.
+                All Rights Reserved.
+            </p>
+
+        </div>
+    </footer>
+
+</body>
+</html>
