@@ -1038,28 +1038,28 @@ button {
 .case-study-page .hero {
     min-height: auto;
     display: block;
-    padding-top: 100px;
-    padding-bottom: 65px;
-}
-
-.case-study-page .section {
-    padding-top: 45px;
+    padding-top: 85px;
     padding-bottom: 45px;
 }
 
+.case-study-page .section {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
 .case-study-page .section h2 {
-    margin-bottom: 22px;
+    margin-bottom: 18px;
 }
 
 .case-study-page .section p {
-    line-height: 1.8;
-    margin-bottom: 15px;
+    line-height: 1.7;
+    margin-bottom: 12px;
 }
 
 .case-study-page .skills-grid {
-    margin-top: 25px;
+    margin-top: 20px;
 }
 
 .case-study-page .skill-card {
-    padding: 25px;
+    padding: 22px;
 }
